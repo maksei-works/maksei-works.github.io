@@ -1,0 +1,4 @@
+# ads.txt for www.maksei-works.net
+# Google AdSense のアカウント取得・パブリッシャーID発行後に、
+# 以下のコメント（# ）を外し、pub-XXXXXXXXXXXXXXXX を実際の16桁IDへ置き換えてください。
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
