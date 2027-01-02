@@ -5,6 +5,17 @@
   <!-- Root / Portal -->
   <url>
     <loc>https://www.maksei-works.net/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.maksei-works.net/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.maksei-works.net/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maksei-works.net/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.maksei-works.net/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.maksei-works.net/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.maksei-works.net/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maksei-works.net/" />
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -85,6 +96,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.maksei-works.net/hugecsv_diff_web/en/manual.html" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.maksei-works.net/hugecsv_diff_web/ja/notifications.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.maksei-works.net/hugecsv_diff_web/ja/notifications.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.maksei-works.net/hugecsv_diff_web/en/notifications.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.maksei-works.net/hugecsv_diff_web/en/notifications.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.maksei-works.net/hugecsv_diff_web/ja/notifications.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.maksei-works.net/hugecsv_diff_web/en/notifications.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.maksei-works.net/hugecsv_diff_web/ja/terms-of-service.html</loc>

@@ -1,1 +1,405 @@
-<meta http-equiv="refresh" content="0; url=/hugediff_web/">
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SH7YP9G9S1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-SH7YP9G9S1');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maksei-Worksが公開しているWindows向け大容量ファイル比較ツール一覧。テキスト・ログ・フォルダ比較のHugeDiffと、主キー突合対応CSV比較のHugeCsvDiffを案内しています。">
+    <link rel="alternate" hreflang="ja" href="https://www.maksei-works.net/" />
+    <link rel="alternate" hreflang="en" href="https://www.maksei-works.net/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.maksei-works.net/" />
+    <link rel="canonical" href="https://www.maksei-works.net/" />
+    <title>Maksei-Works - Windows向け大容量ファイル比較ツール</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.maksei-works.net/" />
+    <meta property="og:title" content="Maksei-Works - Windows向け大容量ファイル比較ツール" />
+    <meta property="og:description" content="テキスト・ログ・フォルダ比較のHugeDiffと、主キー突合対応CSV比較のHugeCsvDiff。いずれもローカル完結・インストール不要のWindows向けフリーソフトです。" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Maksei-Works - Windows向け大容量ファイル比較ツール" />
+    <meta name="twitter:description" content="テキスト・ログ・フォルダ比較のHugeDiffと、主キー突合対応CSV比較のHugeCsvDiffを公開しています。" />
+    <style>
+        :root {
+            --primary: #1e40af;
+            --primary-bg: #eff6ff;
+            --border: #cbd5e1;
+            --text: #0f172a;
+            --muted: #475569;
+            --accent: #10b981;
+            --accent-hover: #059669;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "メイリオ", Meiryo, sans-serif;
+            background-color: #f8fafc;
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 20px auto;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            padding: 36px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .top-nav {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 24px;
+            font-size: 13px;
+        }
+        .top-nav a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+        .top-nav a:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding-bottom: 24px;
+            border-bottom: 2px solid var(--primary);
+            margin-bottom: 32px;
+        }
+        .hero h1 {
+            font-size: 32px;
+            margin: 0 0 12px 0;
+            color: var(--text);
+            letter-spacing: -0.5px;
+        }
+        .hero p {
+            font-size: 16px;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        .tool-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            margin-bottom: 36px;
+        }
+        .tool-card {
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--primary);
+            background-color: #f8fafc;
+            border-radius: 6px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+        }
+        .tool-card.csv {
+            border-top-color: var(--accent);
+        }
+        .tool-meta {
+            margin-bottom: 10px;
+        }
+        .tool-category {
+            font-size: 12px;
+            font-weight: bold;
+            color: var(--primary);
+            background: var(--primary-bg);
+            padding: 2px 10px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+        .tool-card.csv .tool-category {
+            color: #047857;
+            background: #ecfdf5;
+        }
+        .tool-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .tool-icon {
+            width: 56px;
+            height: 56px;
+            flex-shrink: 0;
+            object-fit: contain;
+        }
+        .tool-card h2 {
+            font-size: 22px;
+            margin: 0;
+            color: var(--text);
+        }
+        .tool-card p {
+            font-size: 14px;
+            color: #334155;
+            margin: 0 0 16px 0;
+        }
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 0 0 20px 0;
+            padding: 0;
+            list-style: none;
+        }
+        .tag-list li {
+            font-size: 12px;
+            color: #334155;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 2px 8px;
+        }
+        .card-actions {
+            margin-top: auto;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .card-btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.2s;
+        }
+        .card-btn:hover {
+            background-color: #1d4ed8;
+        }
+        .tool-card.csv .card-btn {
+            background-color: var(--accent);
+        }
+        .tool-card.csv .card-btn:hover {
+            background-color: var(--accent-hover);
+        }
+        .card-sub-link {
+            font-size: 13px;
+            color: var(--muted);
+            text-decoration: none;
+        }
+        .card-sub-link:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        h2.section-title {
+            font-size: 17px;
+            color: var(--text);
+            margin: 0 0 14px 0;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-bottom: 32px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            min-width: 520px;
+        }
+        th, td {
+            border: 1px solid var(--border);
+            padding: 10px 14px;
+            vertical-align: top;
+        }
+        thead th {
+            background-color: #f1f5f9;
+            color: var(--text);
+            text-align: left;
+        }
+        tbody th {
+            background-color: #f8fafc;
+            color: #334155;
+            text-align: left;
+            width: 24%;
+        }
+
+        .common-notes {
+            background-color: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 20px 24px;
+            margin-bottom: 32px;
+        }
+        .common-notes ul {
+            margin: 0;
+            padding-left: 20px;
+            font-size: 14px;
+            color: #334155;
+        }
+        .common-notes li {
+            margin-bottom: 6px;
+        }
+        .common-notes li:last-child {
+            margin-bottom: 0;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: var(--muted);
+        }
+        .footer-links {
+            margin-bottom: 12px;
+        }
+        .footer-links a {
+            color: var(--muted);
+            margin: 0 8px;
+            text-decoration: none;
+        }
+        .footer-links a:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 12px;
+            }
+            .container {
+                padding: 22px 18px;
+                margin: 8px auto;
+            }
+            .hero h1 {
+                font-size: 26px;
+            }
+            .tool-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <nav class="top-nav" aria-label="言語切替">
+        <a href="/en/">English</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Maksei-Works</h1>
+        <p>Windows向けの大容量ファイル比較ツール（フリーソフト）</p>
+    </header>
+
+    <main>
+        <section class="tool-grid" aria-label="公開ツール一覧">
+            <article class="tool-card">
+                <div class="tool-meta">
+                    <span class="tool-category">テキスト・ログ・フォルダ</span>
+                </div>
+                <div class="tool-head">
+                    <img src="img/hugediff-icon.png" alt="" class="tool-icon" width="56" height="56">
+                    <h2>HugeDiff</h2>
+                </div>
+                <p>2GB規模・100万行超のログやテキストファイル、フォルダ構造を比較できるツールです。UI仮想化とストリーミング読み込みにより、行単位で差分を確認できます。</p>
+                <ul class="tag-list">
+                    <li>行単位比較</li>
+                    <li>フォルダ比較</li>
+                    <li>ダーク / ライトモード</li>
+                </ul>
+                <div class="card-actions">
+                    <a href="/hugediff_web/" class="card-btn">詳細・ダウンロード</a>
+                    <a href="/hugediff_web/ja/manual.html" class="card-sub-link">使い方ガイド</a>
+                </div>
+            </article>
+
+            <article class="tool-card csv">
+                <div class="tool-meta">
+                    <span class="tool-category">CSV・TSV（主キー突合）</span>
+                </div>
+                <div class="tool-head">
+                    <img src="img/hugecsvdiff-icon.png" alt="" class="tool-icon" width="56" height="56">
+                    <h2>HugeCsvDiff</h2>
+                </div>
+                <p>行の並び順が異なる大規模CSV・TSVを、主キー・複合キーで突合してセル単位に比較できるツールです。内部処理に組込みのDuckDBを使用し、仮想ページングで閲覧・検索できます。</p>
+                <ul class="tag-list">
+                    <li>主キー / 複合キー突合</li>
+                    <li>行の詳細比較</li>
+                    <li>差分サマリー出力</li>
+                </ul>
+                <div class="card-actions">
+                    <a href="/hugecsv_diff_web/" class="card-btn">詳細・ダウンロード</a>
+                    <a href="/hugecsv_diff_web/ja/manual.html" class="card-sub-link">使い方ガイド</a>
+                </div>
+            </article>
+        </section>
+
+        <h2 class="section-title">■ 機能比較</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>項目</th>
+                        <th>HugeDiff</th>
+                        <th>HugeCsvDiff</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>主な比較対象</th>
+                        <td>テキスト、ログ、ソースコード、CSV（行単位比較）、フォルダ</td>
+                        <td>CSV、TSV、テキスト形式の表データ</td>
+                    </tr>
+                    <tr>
+                        <th>突合方式</th>
+                        <td>行単位の比較</td>
+                        <td>主キー・複合キーによるレコード突合（行順ズレ対応）</td>
+                    </tr>
+                    <tr>
+                        <th>主な確認・出力</th>
+                        <td>横並び差分表示、フォルダ階層比較、テキスト出力 / クリップボードコピー</td>
+                        <td>ステータス別フィルタ、縦並びの行詳細比較、CSV出力（3形式）、Markdown差分サマリー</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <section class="common-notes" aria-label="共通仕様">
+            <h2 class="section-title" style="margin-bottom: 10px;">■ 共通仕様</h2>
+            <ul>
+                <li><strong>対応OS・形態：</strong> Windows 10 / 11 (64bit) 向け。ランタイム内包のため、Zipを解凍するだけで起動できます（インストール不要・レジストリ非変更）。</li>
+                <li><strong>ローカル完結処理：</strong> 比較対象ファイルの読み込み・解析・出力はPC内で完結し、ファイル内容を外部サーバーへ送信する仕様はありません（起動時にお知らせ確認等の通信を行う場合があります）。</li>
+                <li><strong>利用条件・言語：</strong> 個人利用・商用利用ともに無料のフリーソフトです。日本語・英語のUI切り替えに対応しています。</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="/hugediff_web/">HugeDiff</a>
+            <span>|</span>
+            <a href="/hugecsv_diff_web/">HugeCsvDiff</a>
+            <span>|</span>
+            <a href="https://github.com/maksei-works">開発者について（GitHub）</a>
+        </div>
+        &copy; 2026-2027 Maksei-Works All Rights Reserved.
+    </footer>
+</div>
+
+</body>
+</html>
